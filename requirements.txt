@@ -1,0 +1,12 @@
+# LARP TOOLS v69.420 — Dependencies
+
+# Minimal by design. The interface carries the weight.
+
+colorama>=0.4.6
+rich>=13.0.0
+
+# No external API calls. No network dependencies.
+
+# All intelligence processing is local.
+
+# Two libraries. Sixteen modules. OMEGA clearance.
